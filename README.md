@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Compare JSON configurations and detect added, removed, changed or retyped values without printing their contents.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Baseline and current JSON files |
+| Output | Structural change counts; optional JSON Pointer paths |
+| Limits | Not a semantic or vendor-specific configuration validator; paths may disclose sensitive details. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py baseline.json current.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#ConfigurationDrift #ConfigurationManagement #Devops #Json #Python #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Offline structural JSON configuration drift detection with value-free reports and optional path disclosure.
 
 ## Usage (Python 3.10+)

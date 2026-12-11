@@ -1,0 +1,28 @@
+# Config Drift Audit
+
+> Compare JSON configurations and detect added, removed, changed or retyped values without printing their contents.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Baseline and current JSON files
+- Outputs: Structural change counts; optional JSON Pointer paths
+- Example: `python tool.py baseline.json current.json`
+- Limitations: Not a semantic or vendor-specific configuration validator; paths may disclose sensitive details.
+- Topics: configuration-drift, configuration-management, devops, json, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
